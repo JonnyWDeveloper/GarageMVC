@@ -1,0 +1,66 @@
+.navbar-nav {
+  flex-direction: row;
+  gap: 1rem;
+}
+
+.div-search {
+  flex-wrap: wrap;
+  gap: .5rem;
+}
+
+.div-search .christer-search-box {
+  margin-left: .5rem;
+}
+
+.form-group {
+  margin-bottom: 1rem;
+}
+
+.form-group label {
+  margin-bottom: .35rem;
+}
+
+.form-control[readonly] {
+  background-color: aliceblue;
+}
+
+.table-wrap {
+  overflow-x: auto;
+}
+
+.table td {
+  vertical-align: middle;
+}
+
+.actions {
+  white-space: nowrap;
+}
+
+.vehicle-form {
+  max-width: 32rem;
+}
+
+.receipt {
+  max-width: 30rem;
+  margin: 2rem auto 1rem;
+}
+
+.receipt .leftRight {
+  gap: 1rem;
+}
+
+.empty-state {
+  padding: 1.5rem;
+  background: #f5f8fa;
+  border-radius: .25rem;
+}
+
+@media (max-width: 575px) {
+  .navbar-nav {
+    gap: .25rem;
+  }
+
+  .actions .btn {
+    margin-bottom: .25rem;
+  }
+}
